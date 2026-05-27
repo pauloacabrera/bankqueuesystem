@@ -1,0 +1,20 @@
+Queue Number,Customer Name,Service Type,Priority Lane,Queue Status
+A001,,,Normal,Completed
+A002,,,Normal,Completed
+A003,,,Normal,Completed
+A004,Paulo,Loan,Normal,Completed
+A005,Paulo,Loan,Normal,Completed
+P001,Leslie Cabrera,Deposit,Priority,Completed
+A006,Juan Dela Cruz,Deposit,Normal,Completed
+A007,Leslie Cabrera,Deposit,Normal,Completed
+A008,Leslie Cabrera,Deposit,Normal,Completed
+P002,Paulo Cabrera,Deposit,Priority,Completed
+P003,Pauleen Cabrera,Deposit,Priority,Completed
+A009,Joven F. Oroso,Loan,Normal,Serving
+A010,Leslie May Lopez,Deposit,Normal,Serving
+A011,Leopoldo Andres,Deposit,Normal,Serving
+P004,Charm Cabrera,Loan,Priority,Serving
+A012,Paulo Cabrera,Deposit,Normal,Waiting
+P005,Pauleen May Cabrera,Loan,Priority,Waiting
+A013,Charm,Deposit,Normal,Waiting
+A014,Leslie May Cabrera,Loan,Normal,Waiting

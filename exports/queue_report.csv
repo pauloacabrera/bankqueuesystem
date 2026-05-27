@@ -1,0 +1,16 @@
+id,queue_no,customer_name,service_type,priority,status,created_at
+1,A001,,,Normal,Completed,2026-05-25 18:37:06
+2,A002,,,Normal,Completed,2026-05-25 18:37:10
+3,A003,,,Normal,Completed,2026-05-25 18:37:10
+4,A004,Paulo,Loan,Normal,Completed,2026-05-25 18:41:49
+5,A005,Paulo,Loan,Normal,Completed,2026-05-25 18:41:56
+6,P001,Leslie Cabrera,Deposit,Priority,Completed,2026-05-25 18:48:19
+7,A006,Juan Dela Cruz,Deposit,Normal,Completed,2026-05-25 18:48:44
+8,A007,Leslie Cabrera,Deposit,Normal,Completed,2026-05-25 19:12:00
+9,A008,Leslie Cabrera,Deposit,Normal,Completed,2026-05-25 19:12:10
+10,P002,Paulo Cabrera,Deposit,Priority,Completed,2026-05-25 19:15:47
+11,P003,Pauleen Cabrera,Deposit,Priority,Completed,2026-05-25 19:15:57
+12,A009,Joven F. Oroso,Loan,Normal,Waiting,2026-05-25 19:38:08
+13,A010,Leslie May Lopez,Deposit,Normal,Waiting,2026-05-25 19:38:54
+14,A011,Leopoldo Andres,Deposit,Normal,Waiting,2026-05-26 12:34:05
+15,P004,Charm Cabrera,Loan,Priority,Waiting,2026-05-26 12:34:32
